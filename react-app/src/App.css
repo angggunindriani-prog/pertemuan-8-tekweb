@@ -1,0 +1,151 @@
+.todo-app {
+  width: min(620px, calc(100% - 32px));
+  margin: 48px auto;
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.12);
+  color: #1e293b;
+  text-align: left;
+}
+
+.todo-app h1 {
+  margin: 0 0 20px;
+  color: #1e293b;
+  text-align: center;
+  font-size: 36px;
+}
+
+.todo-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+.todo-form input {
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.todo-form input:focus {
+  border-color: #2563eb;
+  outline: 3px solid rgba(37, 99, 235, 0.12);
+}
+
+.todo-form button,
+.todo-filter button,
+.delete-button {
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.todo-form button {
+  padding: 12px 18px;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.todo-error {
+  grid-column: 1 / -1;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.todo-summary {
+  display: flex;
+  justify-content: space-between;
+  margin: 18px 0 12px;
+  color: #475569;
+}
+
+.todo-filter {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.todo-filter button {
+  padding: 8px 12px;
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.todo-filter button.active {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.todo-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.todo-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.todo-checkbox input {
+  width: 18px;
+  height: 18px;
+  accent-color: #2563eb;
+}
+
+.todo-checkbox span {
+  overflow-wrap: anywhere;
+}
+
+.completed {
+  color: #64748b;
+  text-decoration: line-through;
+}
+
+.delete-button {
+  padding: 8px 10px;
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.todo-empty {
+  padding: 24px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  color: #64748b;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .todo-form {
+    grid-template-columns: 1fr;
+  }
+
+  .todo-form button {
+    width: 100%;
+  }
+
+  .todo-filter {
+    flex-wrap: wrap;
+  }
+}
